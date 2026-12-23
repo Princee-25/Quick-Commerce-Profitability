@@ -4,7 +4,7 @@
 
 *Independent student analysis by Prince Bhatia, using public filings. Not affiliated with Swiggy or Eternal.*
 
-![Simulator page of the dashboard](dashboard/page_3_simulator.png)
+![Dashboard: how far behind is Instamart](page_1_gap.png)
 
 ## Key findings (Q2 FY27, July to September 2026)
 
@@ -31,15 +31,26 @@ Made on 23 December 2026 for Instamart's Q3 FY27 (October to December 2026):
 
 I will add the actual results and explain my misses once Swiggy reports.
 
+## Dashboard
+
+**Is Swiggy's plan on track?**
+
+![Dashboard: is the plan on track](page_2_plan_test.png)
+
+**What would it take to break even?**
+
+![Dashboard: break-even simulator](page_3_simulator.png)
+
 ## What is in this repository
 
-| Folder | Contents |
+| File | Contents |
 |---|---|
-| `data/` | Five quarters of data for both companies, with a source for each row |
-| `sql/` | SQLite view and queries that make the two companies comparable |
-| `model/` | Excel model: scenarios, sensitivity, levers and forecast |
-| `dashboard/` | Power BI file and page images |
-| `docs/` | Two-page CFO memo and one-page requirements document |
+| [CFO_memo.pdf](CFO_memo.pdf) | Two-page memo with the verdict and recommendations |
+| [BRD.pdf](BRD.pdf) | One-page requirements document |
+| [breakeven_model.xlsx](breakeven_model.xlsx) | Excel model: scenarios, sensitivity, levers and forecast |
+| [analysis.sql](analysis.sql) | SQLite view and queries that make the two companies comparable |
+| [qc_quarterly.csv](qc_quarterly.csv) | Five quarters of data for both companies, with a source for each row |
+| [Instamart Project.pbix](Instamart%20Project.pbix) | Power BI dashboard file |
 
 ## Method
 
