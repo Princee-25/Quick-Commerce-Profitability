@@ -1,0 +1,11 @@
+brand,fy_quarter,quarter_end,gov_cr,nov_cr,nov_pct_gov,orders_mn,contribution_cr,contribution_pct,contribution_base,adj_ebitda_cr,dark_stores,mtu_mn,source
+Instamart,Q2FY26,2025-09-30,7022,4892,70,100.8,-181,-2.6,GOV,-849,1102,12.0,Swiggy Q2FY26 letter; Q1FY27 letter p7; NOV derived
+Instamart,Q3FY26,2025-12-31,7938,5477,69,106.4,,-2.5,GOV,-908,1136,12.8,Swiggy Q3FY26 letter p7; NOV derived
+Instamart,Q4FY26,2026-03-31,7881,5675,72,112.6,,-1.8,GOV,-858,1143,13.3,Swiggy Q4FY26 letter p4 and p7
+Instamart,Q1FY27,2026-06-30,7907,5817,74,114.5,,-0.2,GOV,-778,1171,13.5,Swiggy Q1FY27 letter p4 and p7
+Instamart,Q2FY27,2026-09-30,9230,6594,71,130.3,,-1.0,GOV,-895,1240,14.8,Swiggy Q2FY27 letter p4 and p7
+Blinkit,Q2FY26,2025-09-30,,11679,,222.7,542,4.6,NOV,-156,1816,20.8,Eternal Q2FY27 letter p12-13
+Blinkit,Q3FY26,2025-12-31,,13300,,243.3,736,5.5,NOV,4,2027,23.6,Eternal Q2FY27 letter p12-13
+Blinkit,Q4FY26,2026-03-31,,14386,,273.9,782,5.4,NOV,37,2243,27.2,Eternal Q2FY27 letter p12-13
+Blinkit,Q1FY27,2026-06-30,,17132,,331.0,907,5.3,NOV,102,2443,31.8,Eternal Q2FY27 letter p12-13
+Blinkit,Q2FY27,2026-09-30,,20940,,398.9,1118,5.3,NOV,184,2751,37.0,Eternal Q2FY27 letter p12-13
